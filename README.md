@@ -1,4 +1,3 @@
-[MD]
 # BanEnch
 ## 禁止或降低指定等级的附魔
 - 是否还在为玩家卡出BUG获得的超高等级的附魔而烦恼
@@ -126,4 +125,3 @@ no_check:
 
 ### 开源地址
 https://github.com/Xnidada/BanEnch
-[/MD]

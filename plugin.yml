@@ -1,0 +1,8 @@
+name: BanEnch
+main: xiani.BanEnch.Main
+version: 3.0
+author: X_ni_dada
+
+commands:
+  banench:
+    usage: /banench reload/show/remove/removeplayer

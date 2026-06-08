@@ -1,0 +1,19 @@
+# 在这里添加更多的附魔名
+# 使用banench.<附魔名>.<等级> 给予玩家某附魔名能够附魔等级的限权
+banned-enchants:
+  sharpness:
+    message: "&a锋利最大附魔到两级"
+    max-level: 2
+    # 当设置为true时,则为直接移除超过最大等级的附魔,当设置为false时,为将对应附魔降低到对应等级
+    remove: false
+  knockback:
+    message: "&a击退最大附魔为一级"
+    max-level: 1
+    remove: true
+  looting:
+    message: "&a收割者最大3级"
+    max-level: 3
+    remove: true
+# 当物品包含下面lore时，不检测附魔
+no_check:
+  lore: "此物品不检测附魔"
